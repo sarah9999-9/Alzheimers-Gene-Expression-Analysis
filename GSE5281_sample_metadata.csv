@@ -1,0 +1,162 @@
+Sample_ID,Sample_Title,sample amount,bio-source name,organism,organ/tissue type,organ region,cell type,ethnicity,developmental stage,disease state,sex,genetic variation,age
+GSM119615,EC control 1,10 ug,EC control 1,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,63 years
+GSM119616,EC control 2,10 ug,EC control 2,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,85 years
+GSM119617,EC control 3,10 ug,EC control 3,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,80 years
+GSM119618,EC control 4,10 ug,EC control 4,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,80 years
+GSM119619,EC control 5,10 ug,EC control 5,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,female,None,102 years
+GSM119620,EC control 6,10 ug,EC control 6,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119621,EC control 7,10 ug,EC control 7,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,76 years
+GSM119622,EC control 8,10 ug,EC control 8,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,83 years
+GSM119623,EC control 9,10 ug,EC control 9,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119624,EC control 10,10 ug,EC control 10,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,female,None,88 years
+GSM119625,EC control 11,10 ug,EC control 11,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,female,None,82 years
+GSM119626,EC control 12,10 ug,EC control 12,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,69 years
+GSM119627,EC control 13,10 ug,EC control 13,Human,brain,Entorhinal Cortex,layer III neurons,Caucasian,Adult,normal,male,None,78 years
+GSM119628,HIP control 1,10 ug,HIP control 1,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,85 days
+GSM119629,HIP control 2,10 ug,HIP control 2,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,80 years
+GSM119630,HIP control 3,10 ug,HIP control 3,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,80 years
+GSM119631,HIP control 4,10 ug,HIP control 4,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,female,None,102 years
+GSM119632,HIP control 5,10 ug,HIP control 5,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,63 years
+GSM119633,HIP control 6,10 ug,HIP control 6,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119634,HIP control 7,10 ug,HIP control 7,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,76 years
+GSM119635,HIP control 8,10 ug,HIP control 8,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,83 years
+GSM119636,HIP control 9,10 ug,HIP control 9,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119637,HIP control 10,10 ug,HIP control 10,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,female,None,88 years
+GSM119638,HIP control 11,10 ug,HIP control 11,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,female,None,73 years
+GSM119639,HIP control 12,10 ug,HIP control 12,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,69 years
+GSM119640,HIP control 13,10 ug,HIP control 13,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,normal,male,None,78 years
+GSM119641,MTG control 1,10 ug,MTG control 1,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,85 years
+GSM119642,MTG control 2,10 ug,MTG control 2,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,80 years
+GSM119643,MTG control 3,10 ug,MTG control 3,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,female,None,102 years
+GSM119644,MTG control 4,10 ug,MTG control 4,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,63 years
+GSM119645,MTG control 5,10 ug,MTG control 5,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119646,MTG control 6,10 ug,MTG control 6,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,83 years
+GSM119647,MTG control 7,10 ug,MTG control 7,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119648,MTG control 8,10 ug,MTG control 8,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,female,None,88 years
+GSM119649,MTG control 9,10 ug,MTG control 9,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,female,None,82 years
+GSM119650,MTG control 10,10 ug,MTG control 10,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,female,None,73 years
+GSM119651,MTG control 11,10 ug,MTG control 11,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,69 years
+GSM119652,MTG control 12,10 ug,MTG control 12,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,78 years
+GSM119653,PC control 1,10 ug,PC control 1,Human,brain,Posterior Cingulate,layer III neurons,Caucasian,Adult,normal,male,None,85 years
+GSM119654,PC control 2,10 ug,PC control 2,Human,brain,Posterior Cingulate,layer III neurons,Caucasian,Adult,normal,male,None,80 years
+GSM119655,PC control 3,10 ug,PC control 3,Human,brain,Posterior Cingulate,layer III neurons,Caucasian,Adult,normal,female,None,102 years
+GSM119656,PC control 4,10 ug,PC control 4,Human,brain,Posterior Cingulate,layer III neurons,Caucasian,Adult,normal,male,None,63 years
+GSM119657,PC control 5,10 ug,PC control 5,Human,brain,Posterior Cingulate,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119658,PC control 6,10 ug,PC control 6,Human,brain,Posterior Singulate,layer III neurons,Caucasian,Adult,normal,male,None,76 years
+GSM119659,PC control 7,10 ug,PC control 7,Human,brain,Posterior cingulate,layer III neurons,Caucasian,Adult,normal,male,None,83 years
+GSM119660,PC control 8,10 ug,PC control 8,Human,brain,Posterior cingulate,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119661,PC control 9,10 ug,PC control 9,Human,brain,Posterior cingulate,layer III neurons,Caucasian,Adult,normal,female,None,88 years
+GSM119662,PC control 10,10 ug,PC control 10,Human,brain,Posterior cingulate,layer III neurons,Caucasian,Adult,normal,female,None,82 years
+GSM119663,PC control 11,10 ug,PC control 11,Human,brain,Posterior cingulate,layer III neurons,Caucasian,Adult,normal,female,None,73 years
+GSM119664,PC control 12,10 ug,PC control 12,Human,brain,Posterior cingulate,layer III neurons,Caucasian,Adult,normal,male,None,69 years
+GSM119665,PC control 13,10 ug,PC control 13,Human,brain,Posterior cingulate,layer III neurons,Caucasian,Adult,normal,male,None,78 years
+GSM119666,SFG control 1,10 ug,SFG control 1,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119667,SFG control 2,10 ug,SFG control 2,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,female,None,88 years
+GSM119668,SFG control 3,10 ug,SFG control 3,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,female,None,82 years
+GSM119669,SFG control 4,10 ug,SFG control 4,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,female,None,73 years
+GSM119670,SFG control 5,10 ug,SFG control 5,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,female,None,102 years
+GSM119671,SFG control 6,10 ug,SFG control 6,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,63 years
+GSM119672,SFG control 7,10 ug,SFG control 7,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119673,SFG control 8,10 ug,SFG control 8,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,76 years
+GSM119674,SFG control 9,10 ug,SFG control 9,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,83 years
+GSM119675,SFG control 10,10 ug,SFG control 10,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,69 years
+GSM119676,SFG control 11,10 ug,SFG control 11,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,normal,male,None,78 years
+GSM119677,VCX control 1,10 ug,VCX control 1,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,male,None,85 years
+GSM119678,VCX control 2,10 ug,VCX control 2,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,male,None,80 years
+GSM119679,VCX control 3,10 ug,VCX control 3,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,male,None,63 years
+GSM119680,VCX control 4,10 ug,VCX control 4,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119681,VCX control 5,10 ug,VCX control 5,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,male,None,76 years
+GSM119682,VCX control 6,10 ug,VCX control 6,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,male,None,83 years
+GSM119683,VCX control 7,10 ug,VCX control 7,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,male,None,79 years
+GSM119684,VCX control 8,10 ug,VCX control 8,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,female,None,88 years
+GSM119685,VCX control 9,10 ug,VCX control 9,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,female,None,82 years
+GSM119686,VCX control 10,10 ug,VCX control 10,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,female,None,73 years
+GSM119687,VCX control 11,10 ug,VCX control 11,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,male,None,69 years
+GSM119688,VCX control 12,10 ug,VCX control 12,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,normal,male,None,78 years
+GSM238763,EC_affected_1,10 ng,EC_affected_1,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,82 years
+GSM238790,EC_affected_2,10 ng,EC_affected_2,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,86 years
+GSM238791,EC_affected_3,10 ug,EC_affected_3,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,93 years
+GSM238792,EC_affected_4,10 ng,EC_affected_4,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,84 years
+GSM238793,EC_affected_5,10 ng,EC_affected_5,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,79 years
+GSM238794,EC_affected_6,10 ng,EC_affected_6,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,78 years
+GSM238795,EC_affected_7,10 ng,EC_affected_7,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,91 years
+GSM238796,EC_affected_8,10 ng,EC_affected_8,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,86 years
+GSM238797,EC_affected_9,10 ng,EC_affected_9,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,97 years
+GSM238798,EC_affected_10,10 ng,EC_affected_10,Human,brain,Entorhinal Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,80 years
+GSM238799,HIP_affected_1,10 ng,HIP_affected_1,Human,brain,hippocampus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,72 years
+GSM238800,HIP_affected_2,10 ng,HIP_affected_2,Human,brain,hippocampus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,73 years
+GSM238801,HIP_affected_3,10 ng,HIP_affected_3,Human,brain,hippocampus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,75 years
+GSM238802,HIP_affected_4,10 ng,HIP_affected_4,Human,brain,hippocampus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,70 years
+GSM238803,HIP_affected_5,10 ng,HIP_affected_5,Human,brain,hippocampus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,85 years
+GSM238804,HIP_affected_6,10 ng,HIP_affected_6,Human,brain,hippocampus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,77 years
+GSM238805,HIP_affected_7,10 ng,HIP_affected_7,Human,brain,hippocampus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,79 years
+GSM238806,HIP_affected_8,10 ng,HIP_affected_8,Human,brain,hippocampus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,88 years
+GSM238807,HIP_affected_9,10 ng,HIP_affected_9,Human,brain,hippocampus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,81 years
+GSM238808,HIP_affected_10,10 ng,HIP_affected_10,Human,brain,hippocampus,layer III neurons,Caucasian,Adult,Alzheimer's Disease,male,None,78 years
+GSM238809,MTG_affected_1,10 ng,MTG_affected_1,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,73 years
+GSM238810,MTG_affected_2,10 ng,MTG_affected_2,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,81 years
+GSM238811,MTG_affected_3,10 ng,MTG_affected_3,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,72 years
+GSM238812,MTG_affected_4,10 ng,MTG_affected_4,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,75 years
+GSM238813,MTG_affected_5,10 ng,MTG_affected_5,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,78 years
+GSM238815,MTG_affected_6,10 ng,MTG_affected_6,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,75 years
+GSM238816,MTG_affected_7,10 ng,MTG_affected_7,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,87 years
+GSM238817,MTG_affected_8,10 ng,MTG_affected_8,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,>90 years
+GSM238818,MTG_affected_9,10 ng,MTG_affected_9,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,68 years
+GSM238819,MTG_affected_10,10 ng,MTG_affected_10,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,81 years
+GSM238820,MTG_affected_11,10 ng,MTG_affected_11,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,85 years
+GSM238821,MTG_affected_12,10 ng,MTG_affected_12,Human,brain,Medial Temporal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,79 years
+GSM238822,MTG_affected_13,10 ng,MTG_affected_13,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,Alzheimer's Disease,female,None,82 years
+GSM238823,MTG_affected_14,10 ng,MTG_affected_14,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,Alzheimer's Disease,male,None,88 years
+GSM238824,MTG_affected_15,10 ng,MTG_affected_15,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,Alzheimer's Disease,male,None,72 years
+GSM238825,MTG_affected_16,10 ng,MTG_affected_16,Human,brain,Medial Temporal Gyrus,layer III neurons,Caucasian,Adult,Alzheimer's Disease,female,None,80 years
+GSM238826,PC_affected_1,10 ng,PC_affected_1,Human,brain,Posterior Cingulate,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,73 years
+GSM238827,PC_affected_2,10 ng,PC_affected_2,Human,brain,Posterior Singulate,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,81 years
+GSM238834,PC_affected_3,10 ng,PC_affected_3,Human,brain,Posterior Singulate,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,78 years
+GSM238835,PC_affected_4,10 ng,PC_affected_4,Human,brain,Posterior Singulate,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,75 years
+GSM238837,PC_affected_5,10 ng,PC_affected_5,Human,brain,Posterior Singulate,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,68 years
+GSM238838,PC_affected_6,10 ng,PC_affected_6,Human,brain,Posterior Singulate,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,70.8 years
+GSM238839,PC_affected_7,10 ng,PC_affected_7,Human,brain,Posterior Singulate,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,85 years
+GSM238840,PC_affected_8,10 ng,PC_affected_8,Human,brain,Posterior Singulate,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,79 years
+GSM238841,PC_affected_9,10 ng,PC_affected_9,Human,brain,Posterior Singulate,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,88 years
+GSM238842,SFG_affected_1,10 ng,SFG_affected_1,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,73 years
+GSM238843,SFG_affected_2,10 ng,SFG_affected_2,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,81 years
+GSM238844,SFG_affected_3,10 ng,SFG_affected_3,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,72 years
+GSM238845,SFG_affected_4,10 ng,SFG_affected_4,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,75 years
+GSM238846,SFG_affected_5,10 ng,SFG_affected_5,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,78 years
+GSM238847,SFG_affected_6,10 ng,SFG_affected_6,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,75 years
+GSM238848,SFG_affected_7,10 ng,SFG_affected_7,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,87 years
+GSM238851,SFG_affected_8,10 ng,SFG_affected_8,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,95 years
+GSM238854,SFG_affected_9,10 ng,SFG_affected_9,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,68 years
+GSM238855,SFG_affected_10,10 ng,SFG_affected_10,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,95 years
+GSM238856,SFG_affected_11,10 ng,SFG_affected_11,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,70.8 years
+GSM238857,SFG_affected_12,10 ng,SFG_affected_12,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,85 years
+GSM238858,SFG_affected_13,10 ng,SFG_affected_13,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,83 years
+GSM238860,SFG_affected_14,10 ng,SFG_affected_14,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,77 years
+GSM238861,SFG_affected_15,10 ng,SFG_affected_15,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,83 years
+GSM238862,SFG_affected_16,10 ng,SFG_affected_16,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,68 years
+GSM238863,SFG_affected_17,10 ng,SFG_affected_17,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,79 years
+GSM238864,SFG_affected_18,10 ng,SFG_affected_18,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,82 years
+GSM238865,SFG_affected_19,10 ng,SFG_affected_19,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,80 years
+GSM238867,SFG_affected_20,10 ng,SFG_affected_20,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,88 years
+GSM238868,SFG_affected_21,10 ng,SFG_affected_21,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,74 years
+GSM238870,SFG_affected_22,10 ng,SFG_affected_22,Human,brain,Superior Frontal Gyrus,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,72 years
+GSM238871,SFG_affected_23,10 ng,SFG_affected_23,Human,brain,Superior Frontal Gyrus,layer III neurons,Caucasian,Adult,Alzheimer's Disease,female,None,80 years
+GSM238872,VCX_affected_1,10 ng,VCX_affected_1,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,73 years
+GSM238873,VCX_affected_2,10 ng,VCX_affected_2,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,81 years
+GSM238874,VCX_affected_3,10 ng,VCX_affected_3,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,75 years
+GSM238875,VCX_affected_4,10 ng,VCX_affected_4,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,78 years
+GSM238877,VCX_affected_5,10 ng,VCX_affected_5,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,75 years
+GSM238941,VCX_affected_6,10 ng,VCX_affected_6,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,87 years
+GSM238942,VCX_affected_7,10 ng,VCX_affected_7,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,95 years
+GSM238943,VCX_affected_8,10 ng,VCX_affected_8,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,68 years
+GSM238944,VCX_affected_9,10 ng,VCX_affected_9,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,>90 years
+GSM238945,VCX_affected_10,10 ng,VCX_affected_10,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,81.3 years
+GSM238946,VCX_affected_11,10 ng,VCX_affected_11,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,81 years
+GSM238947,VCX_affected_12,10 ng,VCX_affected_12,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,85 years
+GSM238948,VCX_affected_13,10 ng,VCX_affected_13,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,79 years
+GSM238949,VCX_affected_14,10 ng,VCX_affected_14,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,79 years
+GSM238951,VCX_affected_15,10 ng,VCX_affected_15,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,female,None,82 years
+GSM238952,VCX_affected_16,10 ng,VCX_affected_16,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,88 years
+GSM238953,VCX_affected_17,10 ng,VCX_affected_17,Human,brain,Primary Visual Cortex,pyramidal neuron,unknown,Adult,Alzheimer's Disease,male,None,74 years
+GSM238955,VCX_affected_18,10 ng,VCX_affected_18,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,Alzheimer's Disease,male,None,72 years
+GSM238963,VCX_affected_19,10 ng,VCX_affected_19,Human,brain,Primary Visual Cortex,layer III neurons,Caucasian,Adult,Alzheimer's Disease,female,None,80 years

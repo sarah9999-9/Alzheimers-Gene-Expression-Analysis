@@ -1,0 +1,9 @@
+Python libraries required for the project
+
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-learn
