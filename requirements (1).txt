@@ -1,0 +1,12 @@
+# Minimum versions the analysis notebook was written against.
+# Tested in Google Colab. To pin the exact versions of your own run, execute
+# `pip freeze | grep -i -E "pandas|numpy|scipy|statsmodels|scikit-learn|matplotlib|seaborn|requests"` in Colab.
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+statsmodels>=0.13
+scikit-learn>=1.1
+matplotlib>=3.6
+seaborn>=0.13
+requests>=2.28
+notebook>=6.5
